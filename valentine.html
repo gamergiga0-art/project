@@ -1,0 +1,79 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Valentine</title>
+<style>
+  body {
+    background: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+  }
+
+  .card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+
+  button {
+    background: hotpink;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-size: 18px;
+    cursor: pointer;
+  }
+   #result {
+    display: none; /* თავიდან დამალულია */
+    margin-top: 15px;
+  }
+
+  img {
+    width: 200px;
+    border-radius: 10px;
+  }
+</style>
+</head>
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h2>ნიი იქნები ჩემი ვალენტინი და ცხოვრების მეგზური?💗</h2>
+  <button onclick="yesClick()">Yes</button>
+    <button id="noBtn">No</button>
+</div>
+ <div id="result">
+    <h3>მ ი ყ ვ ა რ ხ ა რ პრინცესა !❤️🎉</h3>
+    <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWxpbThkdmVmejZta3VxMmhjdXIxeGNpNGk5d200anpudHpqY21saiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cdNSp4L5vCU7aQrYnV/giphy.gif">
+  </div>
+</div>
+
+</div>
+
+<script>
+function yesClick() {
+  alert("მიყვარხარ! ❤️");
+  document.getElementById("result").style.display = "block";
+}
+
+
+</script>
+
+
+</body>
+
+
+
+</html>
